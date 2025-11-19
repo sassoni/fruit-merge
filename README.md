@@ -1,4 +1,4 @@
-# fruit-merge-game
+# Rock Paper Scissors
 
 This is a web game created with React.
 
